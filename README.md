@@ -20,7 +20,7 @@ The model:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mahima68/diet-recommendation-system.git
+   git clone https://github.com/hardikarora05/diet-recommendation-system.git
    cd diet-recommendation-system
    ```
 
